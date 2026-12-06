@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yoo-jaewon/hackon",
+  "title": "HACK:ON hackathons",
+  "description": "Find verified hackathons in Korea, see HACK:ON events and projects, and draft your own hackathon.",
+  "version": "1.0.0",
+  "websiteUrl": "https://hackon.kr/?from=mcp-registry",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hackon-mcp.tree8727.workers.dev/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/yoo-jaewon/hackon-mcp-registry",
+    "source": "github"
+  }
+}
